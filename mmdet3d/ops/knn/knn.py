@@ -1,7 +1,7 @@
 import torch
 from torch.autograd import Function
 
-from . import knn_ext
+# from . import knn_ext
 
 
 class KNN(Function):

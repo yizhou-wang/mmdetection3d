@@ -1,7 +1,7 @@
 import torch
 from torch.autograd import Function
 
-from . import furthest_point_sample_ext
+# from . import furthest_point_sample_ext
 
 
 class FurthestPointSampling(Function):

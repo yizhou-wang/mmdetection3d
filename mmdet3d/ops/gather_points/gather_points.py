@@ -1,7 +1,7 @@
 import torch
 from torch.autograd import Function
 
-from . import gather_points_ext
+# from . import gather_points_ext
 
 
 class GatherPoints(Function):

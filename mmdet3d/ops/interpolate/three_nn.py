@@ -2,7 +2,7 @@ import torch
 from torch.autograd import Function
 from typing import Tuple
 
-from . import interpolate_ext
+# from . import interpolate_ext
 
 
 class ThreeNN(Function):

@@ -5,7 +5,7 @@ from typing import Tuple
 
 from ..ball_query import ball_query
 from ..knn import knn
-from . import group_points_ext
+# from . import group_points_ext
 
 
 class QueryAndGroup(nn.Module):

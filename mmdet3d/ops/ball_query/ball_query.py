@@ -1,7 +1,7 @@
 import torch
 from torch.autograd import Function
 
-from . import ball_query_ext
+# from . import ball_query_ext
 
 
 class BallQuery(Function):
